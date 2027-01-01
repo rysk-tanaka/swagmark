@@ -28,7 +28,7 @@ jobs:
     needs: validate-branch
     permissions:
       contents: write
-    uses: rysk-tanaka/workflows/.github/workflows/release-on-version-change.yml@8293eaf057b36bda8f2a3dc408e09baddec86498 # main
+    uses: rysk-tanaka/workflows/.github/workflows/release-on-version-change.yml@aa775570e4ae2d9f58d2e4e9f7361b2819244a16 # main
     with:
       version_source: package_json
       tag_prefix: v

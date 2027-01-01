@@ -5,4 +5,4 @@ on:
 
 jobs:
   scan:
-    uses: rysk-tanaka/workflows/.github/workflows/dependabot-scan.yml@8293eaf057b36bda8f2a3dc408e09baddec86498 # main
+    uses: rysk-tanaka/workflows/.github/workflows/dependabot-scan.yml@aa775570e4ae2d9f58d2e4e9f7361b2819244a16 # main
